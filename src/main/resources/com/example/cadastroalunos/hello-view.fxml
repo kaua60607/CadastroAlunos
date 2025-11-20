@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.cadastroalunos.HelloController">
+
+    <top>
+        <VBox spacing="10">
+            <padding>
+                <Insets top="15" right="15" bottom="15" left="15" />
+            </padding>
+
+            <TextField fx:id="txtNome" promptText="Nome do aluno"/>
+            <TextField fx:id="txtIdade" promptText="Idade"/>
+            <ComboBox fx:id="cbCurso" promptText="Curso"/>
+            <Button text="Adicionar" onAction="#adicionar"/>
+            <Button text="Excluir Selecionado" onAction="#excluir"/>
+        </VBox>
+    </top>
+
+    <center>
+        <TableView fx:id="tabela">
+            <columns>
+                <TableColumn fx:id="colNome" text="Nome" prefWidth="200"/>
+                <TableColumn fx:id="colIdade" text="Idade" prefWidth="100"/>
+                <TableColumn fx:id="colCurso" text="Curso" prefWidth="200"/>
+            </columns>
+        </TableView>
+    </center>
+
+</BorderPane>
